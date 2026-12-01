@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "sources": [
     {
       "program": "Bonus",
@@ -463,69 +463,6 @@
       "detailChecked": false
     },
     {
-      "id": "bonus-icloud-2611",
-      "program": "Bonus",
-      "bank": "Garanti BBVA",
-      "title": "iCloud ödemeleriniz kadar bonus",
-      "cat": "Bulut",
-      "keywords": [
-        "icloud"
-      ],
-      "reward": "iCloud ödemesi kadar bonus, toplam en fazla 250 TL",
-      "cap": 250,
-      "start": "2026-11-01",
-      "end": "2026-11-30",
-      "audience": "18–26 yaş (kampanya için iletişim kurulan müşteriler)",
-      "join": "Garanti BBVA Mobil > Genç alanından ilk harcamadan önce \"Hemen Katıl\"",
-      "url": "https://www.bonus.com.tr/kampanyalar/bonus-icloud-odeme-kampanyalari",
-      "detailChecked": true
-    },
-    {
-      "id": "bonus-fatura-2611",
-      "program": "Bonus",
-      "bank": "Garanti BBVA",
-      "title": "Otomatik fatura talimatına 800 TL'ye varan bonus",
-      "cat": "Diğer",
-      "keywords": [
-        "fatura",
-        "turkcell",
-        "vodafone",
-        "türk telekom",
-        "superonline",
-        "internet",
-        "elektrik",
-        "doğalgaz"
-      ],
-      "reward": "2 talimata 200, 4 talimata 400, 6 talimata 800 TL bonus",
-      "cap": 800,
-      "start": "2026-11-01",
-      "end": "2026-11-30",
-      "audience": "Tüm Bonus kart sahipleri (Altın Bonus hariç)",
-      "join": "3340'a FATURA yazıp SMS gönder (BonusFlaş, şube veya 444 0 333'ten talimatta gerekmez), sonra karttan otomatik talimat ver",
-      "url": "https://www.bonus.com.tr/kampanyalar/ofo-1126",
-      "detailChecked": true
-    },
-    {
-      "id": "bonus-gron-fitness-2611",
-      "program": "Bonus",
-      "bank": "Garanti BBVA",
-      "title": "Gron Fitness'ta %25 indirim",
-      "cat": "Diğer",
-      "keywords": [
-        "gron",
-        "gron fitness",
-        "spor salonu"
-      ],
-      "reward": "6 aylık ve yıllık peşin üyeliklere %25 indirim",
-      "cap": null,
-      "start": "2026-11-01",
-      "end": "2026-11-30",
-      "audience": "Bonus kart sahipleri (Bonus Flexi ve Altın Bonus hariç)",
-      "join": "İlk harcamadan önce BonusFlaş'tan \"Hemen Katıl\"",
-      "url": "https://www.bonus.com.tr/kampanyalar/gron-fitness-indirim-kampanyalari",
-      "detailChecked": true
-    },
-    {
       "id": "maximum-yapay-zeka-2611",
       "program": "Maximum",
       "bank": "İş Bankası",
@@ -564,67 +501,6 @@
       "detailChecked": false
     },
     {
-      "id": "on-oyun-2611",
-      "title": "Oyun platformu harcamasına 300 TL iade",
-      "cat": "Oyun",
-      "keywords": [
-        "steam",
-        "playstation",
-        "psn",
-        "xbox",
-        "epic"
-      ],
-      "reward": "ON Maximum Kredi Kartı ile 3.000 TL ve üzeri ilk oyun platformu işlemine 300 TL iade",
-      "cap": 300,
-      "url": "https://www.on.com.tr/kampanyalar/oyun-platformu-kampanyasi",
-      "program": "ON",
-      "bank": "ON Dijital Bankacılık",
-      "audience": "ON Maximum Kredi Kartı sahipleri",
-      "join": "ON Mobil'de kampanya sayfasından \"Hemen Katıl\"; App Store, Google Play ve cüzdan ödemeleri sayılmaz",
-      "detailChecked": true,
-      "end": "2026-11-30",
-      "start": "2026-11-01"
-    },
-    {
-      "id": "on-chatgpt-2611",
-      "title": "ON Kredi Kartı ile ChatGPT'ye %50 iade",
-      "cat": "Verimlilik",
-      "keywords": [
-        "chatgpt",
-        "openai"
-      ],
-      "reward": "ChatGPT harcamasının %50'si, en fazla 250 TL",
-      "cap": 250,
-      "url": "https://www.on.com.tr/kampanyalar/on-kredi-karti-chatgpt-kampanyasi",
-      "program": "ON",
-      "bank": "ON Dijital Bankacılık",
-      "audience": "ON Kredi Kartı sahibi ON Dijital müşterileri",
-      "join": "İlk harcamadan önce ON Dijital'de \"Hemen Katıl\"; yalnızca ChatGPT'nin kendi sitesinden yapılan ödemeler sayılır",
-      "detailChecked": true,
-      "end": "2026-11-30",
-      "start": "2026-11-01"
-    },
-    {
-      "id": "bonus-genc-steam-2611",
-      "program": "Bonus",
-      "bank": "Garanti BBVA",
-      "title": "Bonus Genç'le oyun harcamalarına toplam 500 TL bonus",
-      "cat": "Oyun",
-      "keywords": [
-        "steam",
-        "itunes",
-        "geforce"
-      ],
-      "reward": "Steam, iTunes ve GeForce NOW Game+'da 300 TL ve üzeri her harcamaya 100 TL, toplam en fazla 500 TL bonus",
-      "cap": 500,
-      "start": "2026-11-01",
-      "end": "2026-11-30",
-      "audience": "Bonus Genç kart ve Bonus Genç Paracard sahipleri",
-      "join": "BonusFlaş'tan \"Hemen Katıl\"; taksitli ve dijital cüzdanla yapılan ödemeler sayılmaz",
-      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyasi",
-      "detailChecked": true
-    },
-    {
       "id": "axess-genc-oyun-2026",
       "program": "Axess",
       "bank": "Akbank",
@@ -641,52 +517,10 @@
       "join": "Akbank Mobil > Kampanyalar'dan Üniversiteli Akbanklı'ya katıl; koşulları kampanya sayfasından teyit edin",
       "url": "https://www.akbank.com/kampanyalar/oyun-platformlari-kampanyasi",
       "detailChecked": false
-    },
-    {
-      "id": "akbank-mobilin-youtube-2611",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "Mobilin Akbanklısı ile ücretsiz YouTube üyeliği",
-      "cat": "Eğlence",
-      "keywords": [
-        "youtube"
-      ],
-      "reward": "YouTube Premium ödemesine 120 TL chip-para (kampanya boyunca bir kez)",
-      "cap": 120,
-      "start": "2026-11-01",
-      "end": "2026-11-30",
-      "audience": "Mobilin Akbanklısı Altın müşterileri (Akbank Kart, Axess, Wings, Free)",
-      "join": "Ödemeden önce Akbank Mobil > Kampanyalar'dan katıl; koşulları kampanya sayfasından teyit edin",
-      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-youtube-kampanyasi",
-      "detailChecked": false
-    },
-    {
-      "id": "bonus-cep-fatura-2611",
-      "program": "Bonus",
-      "bank": "Garanti BBVA",
-      "title": "Otomatik cep telefonu fatura talimatına 1.250 TL bonus",
-      "cat": "Diğer",
-      "keywords": [
-        "turkcell",
-        "vodafone",
-        "türk telekom",
-        "turk telekom",
-        "cep telefonu",
-        "gsm",
-        "fatura"
-      ],
-      "reward": "İlk otomatik cep telefonu fatura talimatına 1.250 TL bonus (talimat 12–30 Kasım arasında verilmeli, bir kez)",
-      "cap": 1250,
-      "start": "2026-11-01",
-      "end": "2026-11-30",
-      "audience": "18–26 yaş, Bonus kredi kartı sahipleri (kampanya için iletişim kurulan müşteriler; maaş müşterileri hariç)",
-      "join": "Talimattan önce Garanti BBVA Mobil > Genç alanından \"Hemen Katıl\"; talimat erken iptal edilirse bonus geri alınır",
-      "url": "https://www.bonus.com.tr/kampanyalar/bonus-fatura-talimati-kampanyasi",
-      "detailChecked": true
     }
   ],
   "prices": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "services": [
       {
         "id": "netflix",
