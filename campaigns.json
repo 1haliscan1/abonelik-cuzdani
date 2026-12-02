@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "sources": [
     {
       "program": "Bonus",
@@ -47,7 +47,7 @@
       "program": "ON",
       "bank": "ON Dijital Bankacılık",
       "url": "https://www.on.com.tr/kampanyalar",
-      "status": "ok"
+      "status": "sayfa okunamadı (2 Aralık)"
     },
     {
       "program": "Papara",
@@ -514,13 +514,76 @@
       "cap": 100,
       "end": "2026-12-31",
       "audience": "18–26 yaş, Üniversiteli Akbanklı programındaki öğrenciler (Axess, Wings, Axess Öğrenci, Akbank kart)",
-      "join": "Akbank Mobil > Kampanyalar'dan Üniversiteli Akbanklı'ya katıl; koşulları kampanya sayfasından teyit edin",
+      "join": "Akbank Mobil > Kampanyalar'dan Üniversiteli Akbanklı'ya katıl; ayda bir kez yararlanılır, uygulama mağazası ve chip-para ödemeleri sayılmaz",
       "url": "https://www.akbank.com/kampanyalar/oyun-platformlari-kampanyasi",
-      "detailChecked": false
+      "detailChecked": true
+    },
+    {
+      "id": "bonus-fatura-2612",
+      "program": "Bonus",
+      "bank": "Garanti BBVA",
+      "title": "Otomatik fatura talimatına 800 TL'ye varan bonus",
+      "cat": "Diğer",
+      "keywords": [
+        "fatura",
+        "turkcell",
+        "vodafone",
+        "türk telekom",
+        "superonline",
+        "internet",
+        "elektrik",
+        "doğalgaz"
+      ],
+      "reward": "2 yeni talimata 200, 4 talimata 400, 6 talimata 800 TL bonus",
+      "cap": 800,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "audience": "Bonus, Bonus American Express, Money Bonus, Bonus Genç ve Bonus Troy bireysel kartlar (Altın Bonus, Bonus Flexi ve Flexi Troy hariç)",
+      "join": "31 Aralık'a kadar 3340'a FATURA yaz (ya da BonusFlaş, şube, 444 0 333), sonra karttan yeni otomatik talimat ver; faturalar en az 3 kez karttan tahsil edilmeli",
+      "url": "https://www.bonus.com.tr/kampanyalar/ofo-1226",
+      "detailChecked": true
+    },
+    {
+      "id": "bonus-genc-steam-2612",
+      "program": "Bonus",
+      "bank": "Garanti BBVA",
+      "title": "Bonus Genç'le oyun harcamalarına toplam 500 TL bonus",
+      "cat": "Oyun",
+      "keywords": [
+        "steam",
+        "itunes",
+        "geforce now",
+        "apple"
+      ],
+      "reward": "Steam, iTunes veya GeForce NOW'da her 300 TL ve üzeri harcamaya 100 TL bonus",
+      "cap": 500,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "audience": "Bonus Genç kart ve Bonus Genç Paracard sahipleri",
+      "join": "BonusFlaş'tan bir kez \"Hemen Katıl\"; taksitli harcama ve cüzdan yüklemeleri sayılmaz",
+      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari",
+      "detailChecked": true
+    },
+    {
+      "id": "akbank-tod-superlig-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "Mobilin Akbanklısı'na 1 aylık ücretsiz TOD Süper Lig paketi",
+      "cat": "Eğlence",
+      "keywords": [
+        "tod"
+      ],
+      "reward": "1 ay ücretsiz TOD Süper Lig paketi (kod sayısı sınırlı)",
+      "cap": null,
+      "end": "2026-12-03",
+      "audience": "Akbank Mobil'den müşteri olan Mobilin Akbanklısı Altın müşterileri",
+      "join": "Akbank Mobil'den kodu al, todtv.com.tr/kupon-kodu sayfasında kullan",
+      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-tod-1-aylik-super-lig-paketi",
+      "detailChecked": true
     }
   ],
   "prices": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "services": [
       {
         "id": "netflix",
