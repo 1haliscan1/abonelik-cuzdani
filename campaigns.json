@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "sources": [
     {
       "program": "Bonus",
@@ -47,7 +47,7 @@
       "program": "ON",
       "bank": "ON Dijital Bankacılık",
       "url": "https://www.on.com.tr/kampanyalar",
-      "status": "sayfa okunamadı (2 Aralık)"
+      "status": "ok"
     },
     {
       "program": "Papara",
@@ -463,44 +463,6 @@
       "detailChecked": false
     },
     {
-      "id": "maximum-yapay-zeka-2611",
-      "program": "Maximum",
-      "bank": "İş Bankası",
-      "title": "2026'daki ilk yapay zekâ ödemenize 250 TL'ye varan MaxiPuan",
-      "cat": "Verimlilik",
-      "keywords": [
-        "chatgpt",
-        "openai",
-        "claude",
-        "gemini",
-        "midjourney"
-      ],
-      "reward": "250 TL'ye varan MaxiPuan",
-      "cap": 250,
-      "end": "2026-12-02",
-      "audience": "Maximum kart sahipleri",
-      "join": "Detaylar kampanya sayfasında",
-      "url": "https://www.maximum.com.tr/kampanyalar",
-      "detailChecked": false
-    },
-    {
-      "id": "maximum-pazarama-plus-2611",
-      "program": "Maximum",
-      "bank": "İş Bankası",
-      "title": "Pazarama'da 1.000 TL alışverişe ücretsiz aylık Pazarama Plus üyeliği",
-      "cat": "Diğer",
-      "keywords": [
-        "pazarama"
-      ],
-      "reward": "1 aylık ücretsiz Pazarama Plus",
-      "cap": null,
-      "end": "2026-12-02",
-      "audience": "Maximum kart sahipleri",
-      "join": "Detaylar kampanya sayfasında",
-      "url": "https://www.maximum.com.tr/kampanyalar",
-      "detailChecked": false
-    },
-    {
       "id": "axess-genc-oyun-2026",
       "program": "Axess",
       "bank": "Akbank",
@@ -580,10 +542,33 @@
       "join": "Akbank Mobil'den kodu al, todtv.com.tr/kupon-kodu sayfasında kullan",
       "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-tod-1-aylik-super-lig-paketi",
       "detailChecked": true
+    },
+    {
+      "id": "bonus-cep-fatura-2612",
+      "program": "Bonus",
+      "bank": "Garanti BBVA",
+      "title": "Otomatik cep telefonu fatura talimatına 1.250 TL bonus",
+      "cat": "Diğer",
+      "keywords": [
+        "fatura",
+        "turkcell",
+        "vodafone",
+        "türk telekom",
+        "cep telefonu",
+        "gsm"
+      ],
+      "reward": "Yeni ilk otomatik cep telefonu fatura talimatına 1.250 TL bonus, Aralık'ta bir kez",
+      "cap": 1250,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "audience": "18–26 yaş, Garanti BBVA Genç müşterileri (maaş müşterileri hariç)",
+      "join": "Talimattan önce Garanti BBVA Mobil > Genç alanında \"Hemen Katıl\", sonra yeni cep telefonu fatura talimatı ver",
+      "url": "https://www.bonus.com.tr/kampanyalar/bonus-fatura-talimati-kampanyasi",
+      "detailChecked": true
     }
   ],
   "prices": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-03",
     "services": [
       {
         "id": "netflix",
