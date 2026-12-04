@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "sources": [
     {
       "program": "Bonus",
@@ -527,23 +527,6 @@
       "detailChecked": true
     },
     {
-      "id": "akbank-tod-superlig-2612",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "Mobilin Akbanklısı'na 1 aylık ücretsiz TOD Süper Lig paketi",
-      "cat": "Eğlence",
-      "keywords": [
-        "tod"
-      ],
-      "reward": "1 ay ücretsiz TOD Süper Lig paketi (kod sayısı sınırlı)",
-      "cap": null,
-      "end": "2026-12-03",
-      "audience": "Akbank Mobil'den müşteri olan Mobilin Akbanklısı Altın müşterileri",
-      "join": "Akbank Mobil'den kodu al, todtv.com.tr/kupon-kodu sayfasında kullan",
-      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-tod-1-aylik-super-lig-paketi",
-      "detailChecked": true
-    },
-    {
       "id": "bonus-cep-fatura-2612",
       "program": "Bonus",
       "bank": "Garanti BBVA",
@@ -565,10 +548,48 @@
       "join": "Talimattan önce Garanti BBVA Mobil > Genç alanında \"Hemen Katıl\", sonra yeni cep telefonu fatura talimatı ver",
       "url": "https://www.bonus.com.tr/kampanyalar/bonus-fatura-talimati-kampanyasi",
       "detailChecked": true
+    },
+    {
+      "id": "on-chatgpt-2612",
+      "title": "ON Kredi Kartı ile ChatGPT'ye %50 iade",
+      "cat": "Verimlilik",
+      "keywords": [
+        "chatgpt",
+        "openai"
+      ],
+      "reward": "ChatGPT harcamasının %50'si, en fazla 250 TL",
+      "cap": 250,
+      "url": "https://on.com.tr/kampanyalar/on-kredi-karti-chatgpt-kampanyasi",
+      "program": "ON",
+      "bank": "ON Dijital Bankacılık",
+      "audience": "ON Kredi Kartı (fiziki veya sanal) sahibi ON Dijital müşterileri",
+      "join": "İlk harcamadan önce ON Dijital'de \"Hemen Katıl\"; yalnızca ChatGPT'nin kendi sitesinden yapılan ödemeler sayılır, Google Play ve App Store hariç",
+      "detailChecked": true,
+      "start": "2026-12-01",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "akbank-pocket-esim-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "Pocket eSIM'de %30 indirim",
+      "cat": "Diğer",
+      "keywords": [
+        "esim",
+        "pocket esim",
+        "roaming"
+      ],
+      "reward": "Pocket eSIM paketlerinde %30 indirim (kişiye özel kodla)",
+      "cap": null,
+      "end": "2026-12-31",
+      "audience": "Akbank Mobil kullanıcıları",
+      "join": "Akbank Mobil'den kişiye özel kodu al; koşulları kampanya sayfasından teyit edin",
+      "url": "https://www.akbank.com/kampanyalar/pocket-esim-kampanyasi",
+      "detailChecked": false
     }
   ],
   "prices": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "services": [
       {
         "id": "netflix",
