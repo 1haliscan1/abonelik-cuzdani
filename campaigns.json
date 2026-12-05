@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "sources": [
     {
       "program": "Bonus",
@@ -47,7 +47,7 @@
       "program": "ON",
       "bank": "ON Dijital Bankacılık",
       "url": "https://www.on.com.tr/kampanyalar",
-      "status": "ok"
+      "status": "sayfa okunamadı (5 Aralık)"
     },
     {
       "program": "Papara",
@@ -586,10 +586,27 @@
       "join": "Akbank Mobil'den kişiye özel kodu al; koşulları kampanya sayfasından teyit edin",
       "url": "https://www.akbank.com/kampanyalar/pocket-esim-kampanyasi",
       "detailChecked": false
+    },
+    {
+      "id": "akbank-meditopia-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "Meditopia Premium 1 ay ücretsiz",
+      "cat": "Verimlilik",
+      "keywords": [
+        "meditopia"
+      ],
+      "reward": "1 aylık Meditopia Premium üyelik (kod sayısı sınırlı, kişi başı bir kez)",
+      "cap": null,
+      "end": "2026-12-31",
+      "audience": "Mobilin Akbanklısı müşterileri",
+      "join": "Akbank Mobil > Kampanyalar'dan kodu al, Meditopia uygulamasında Profil > Ayarlar > Kod kullan",
+      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-meditopia-kampanyasi",
+      "detailChecked": true
     }
   ],
   "prices": {
-    "checked": "2026-12-04",
+    "checked": "2026-12-05",
     "services": [
       {
         "id": "netflix",
