@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "sources": [
     {
       "program": "Bonus",
@@ -47,7 +47,7 @@
       "program": "ON",
       "bank": "ON Dijital Bankacılık",
       "url": "https://www.on.com.tr/kampanyalar",
-      "status": "sayfa okunamadı (5 Aralık)"
+      "status": "ok"
     },
     {
       "program": "Papara",
@@ -606,7 +606,7 @@
     }
   ],
   "prices": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "services": [
       {
         "id": "netflix",
