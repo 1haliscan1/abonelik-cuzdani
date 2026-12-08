@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "sources": [
     {
       "program": "Bonus",
@@ -603,10 +603,31 @@
       "join": "Akbank Mobil > Kampanyalar'dan kodu al, Meditopia uygulamasında Profil > Ayarlar > Kod kullan",
       "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-meditopia-kampanyasi",
       "detailChecked": true
+    },
+    {
+      "id": "maximum-yapay-zeka-2612",
+      "program": "Maximum",
+      "bank": "İş Bankası",
+      "title": "2026'daki ilk yapay zekâ ödemenize 250 TL'ye varan MaxiPuan",
+      "cat": "Verimlilik",
+      "keywords": [
+        "chatgpt",
+        "openai",
+        "claude",
+        "gemini",
+        "midjourney"
+      ],
+      "reward": "250 TL'ye varan MaxiPuan",
+      "cap": 250,
+      "end": "2027-01-01",
+      "audience": "Maximum kart sahipleri",
+      "join": "Detaylar kampanya sayfasında",
+      "url": "https://www.maximum.com.tr/kampanyalar",
+      "detailChecked": false
     }
   ],
   "prices": {
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "services": [
       {
         "id": "netflix",
