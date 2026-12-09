@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "sources": [
     {
       "program": "Bonus",
@@ -47,7 +47,7 @@
       "program": "ON",
       "bank": "ON Dijital Bankacılık",
       "url": "https://www.on.com.tr/kampanyalar",
-      "status": "ok"
+      "status": "sayfa okunamadı"
     },
     {
       "program": "Papara",
@@ -624,10 +624,47 @@
       "join": "Detaylar kampanya sayfasında",
       "url": "https://www.maximum.com.tr/kampanyalar",
       "detailChecked": false
+    },
+    {
+      "id": "maximum-macfit-2612",
+      "program": "Maximum",
+      "bank": "İş Bankası",
+      "title": "MACFit'te 1.000 TL MaxiPuan",
+      "cat": "Diğer",
+      "keywords": [
+        "macfit",
+        "spor salonu",
+        "gym"
+      ],
+      "reward": "1.000 TL MaxiPuan",
+      "cap": 1000,
+      "end": "2027-01-01",
+      "audience": "Maximum kart sahipleri",
+      "join": "Detaylar kampanya sayfasında",
+      "url": "https://www.maximum.com.tr/kampanyalar",
+      "detailChecked": false
+    },
+    {
+      "id": "maximum-esim-roaming-2612",
+      "program": "Maximum",
+      "bank": "İş Bankası",
+      "title": "eSIM roaming data paketi ödemelerinde %40 indirim",
+      "cat": "Diğer",
+      "keywords": [
+        "esim",
+        "roaming"
+      ],
+      "reward": "%40 indirim",
+      "cap": null,
+      "end": "2027-01-01",
+      "audience": "Maximiles kart sahipleri",
+      "join": "Detaylar kampanya sayfasında",
+      "url": "https://www.maximum.com.tr/kampanyalar",
+      "detailChecked": false
     }
   ],
   "prices": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "services": [
       {
         "id": "netflix",
