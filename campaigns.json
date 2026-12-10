@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "sources": [
     {
       "program": "Bonus",
@@ -47,7 +47,7 @@
       "program": "ON",
       "bank": "ON Dijital Bankacılık",
       "url": "https://www.on.com.tr/kampanyalar",
-      "status": "sayfa okunamadı"
+      "status": "ok"
     },
     {
       "program": "Papara",
@@ -619,7 +619,7 @@
       ],
       "reward": "250 TL'ye varan MaxiPuan",
       "cap": 250,
-      "end": "2027-01-01",
+      "end": "2026-12-31",
       "audience": "Maximum kart sahipleri",
       "join": "Detaylar kampanya sayfasında",
       "url": "https://www.maximum.com.tr/kampanyalar",
@@ -638,7 +638,7 @@
       ],
       "reward": "1.000 TL MaxiPuan",
       "cap": 1000,
-      "end": "2027-01-01",
+      "end": "2027-06-01",
       "audience": "Maximum kart sahipleri",
       "join": "Detaylar kampanya sayfasında",
       "url": "https://www.maximum.com.tr/kampanyalar",
@@ -661,10 +661,49 @@
       "join": "Detaylar kampanya sayfasında",
       "url": "https://www.maximum.com.tr/kampanyalar",
       "detailChecked": false
+    },
+    {
+      "id": "akbank-fatura-davet-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "Yakınlarını otomatik fatura talimatına davet et, chip-para kazan",
+      "cat": "Diğer",
+      "keywords": [
+        "fatura",
+        "otomatik fatura",
+        "talimat"
+      ],
+      "reward": "Davet edilen kişi başına seviyeye göre 300, 600 veya 900 TL chip-para",
+      "cap": 5400,
+      "end": "2026-12-31",
+      "audience": "Bireysel Akbank müşterileri (davet edilenin son 90 günde Akbank fatura talimatı olmamalı)",
+      "join": "Akbank Mobil'de Davet Et Kazan'dan kodu al; davet edilen kodu girip fatura talimatı verir",
+      "url": "https://www.akbank.com/kampanyalar/akbankli-yakinlarini-otomatik-fatura-talimatina-davet-et",
+      "detailChecked": false
+    },
+    {
+      "id": "on-wise-rise-2612",
+      "program": "ON",
+      "bank": "ON Dijital Bankacılık",
+      "title": "Wise&Rise üyeliklerinde %60 indirim",
+      "cat": "Verimlilik",
+      "keywords": [
+        "wise&rise",
+        "wisenrise",
+        "wise rise"
+      ],
+      "reward": "%60 indirim",
+      "cap": null,
+      "start": "2025-06-03",
+      "end": "2026-12-31",
+      "audience": "Tüm ON Dijital müşterileri, kişi başı bir kez",
+      "join": "ON Dijital uygulamasında Avantajlar Dünyası'ndan tek kullanımlık kodu al, wisenrise.com ödemesinde gir",
+      "url": "https://on.com.tr/wise-rise-kampanyasi",
+      "detailChecked": true
     }
   ],
   "prices": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-10",
     "services": [
       {
         "id": "netflix",
