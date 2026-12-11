@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "sources": [
     {
       "program": "Bonus",
@@ -372,33 +372,50 @@
       "id": "papara-steam",
       "program": "Papara",
       "bank": "Papara",
-      "title": "Steam harcamalarına %50 cashback",
+      "title": "Oyun platformlarına %20 anında cashback",
       "cat": "Oyun",
       "keywords": [
-        "steam"
+        "steam",
+        "epic games",
+        "riot games",
+        "xbox",
+        "pubg",
+        "playstation"
       ],
-      "reward": "%50 cashback, ayda en fazla 150 TL",
-      "cap": 150,
-      "audience": "Doğrulanmış Papara hesabı sahipleri",
-      "join": "Papara Card ile öde",
-      "url": "https://www.papara.com/en/cashback/steam",
-      "detailChecked": false
+      "reward": "%20 cashback, ayda en fazla 250 TL",
+      "cap": 250,
+      "audience": "Doğrulanmış Papara hesabı ve Papara Card sahipleri (bu ay ve geçen ay toplam en az 750 TL harcama)",
+      "join": "Papara Card ile platformun kendi sitesinden öde",
+      "url": "https://www.papara.com/en/cashback/gaming-cashback",
+      "detailChecked": true,
+      "start": "2026-12-01",
+      "end": "2026-12-31"
     },
     {
       "id": "papara-youtube",
       "program": "Papara",
       "bank": "Papara",
-      "title": "YouTube aboneliğine 50 TL cashback",
+      "title": "Dijital platformlara %50 cashback",
       "cat": "Eğlence",
       "keywords": [
-        "youtube"
+        "youtube",
+        "netflix",
+        "spotify",
+        "amazon prime",
+        "disney",
+        "hbo",
+        "tabii",
+        "tod",
+        "exxen"
       ],
-      "reward": "Sabit 50 TL cashback",
-      "cap": 50,
-      "audience": "Doğrulanmış Papara hesabı sahipleri",
-      "join": "Papara Card ile öde",
-      "url": "https://www.papara.com/en/cashback/youtube",
-      "detailChecked": false
+      "reward": "%50 cashback, ayda en fazla 150 TL",
+      "cap": 150,
+      "audience": "Doğrulanmış Papara hesabı ve Papara Card sahipleri (bu ay ve geçen ay toplam en az 750 TL harcama)",
+      "join": "Papara Card ile platformun kendi sitesinden öde",
+      "url": "https://www.papara.com/en/cashback/platform-cashback",
+      "detailChecked": true,
+      "start": "2026-12-01",
+      "end": "2026-12-31"
     },
     {
       "id": "papara-app-store",
@@ -460,7 +477,9 @@
       "audience": "Doğrulanmış Papara hesabı sahipleri",
       "join": "Faturayı Papara ile öde",
       "url": "https://www.papara.com/en/cashback/internet-tv-faturasi",
-      "detailChecked": false
+      "detailChecked": true,
+      "start": "2026-12-01",
+      "end": "2026-12-31"
     },
     {
       "id": "axess-genc-oyun-2026",
@@ -700,10 +719,32 @@
       "join": "ON Dijital uygulamasında Avantajlar Dünyası'ndan tek kullanımlık kodu al, wisenrise.com ödemesinde gir",
       "url": "https://on.com.tr/wise-rise-kampanyasi",
       "detailChecked": true
+    },
+    {
+      "id": "papara-ai-2612",
+      "program": "Papara",
+      "bank": "Papara",
+      "title": "Yapay zekâ aboneliklerine %25 cashback",
+      "cat": "Verimlilik",
+      "keywords": [
+        "chatgpt",
+        "openai",
+        "claude",
+        "google one",
+        "gemini"
+      ],
+      "reward": "%25 cashback, ayda en fazla 250 TL",
+      "cap": 250,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "audience": "Doğrulanmış Papara hesabı ve Papara Card sahipleri (bu ay ve geçen ay toplam en az 750 TL harcama)",
+      "join": "Papara Card ile markanın kendi sitesinden öde",
+      "url": "https://www.papara.com/en/cashback/ai-cashback",
+      "detailChecked": true
     }
   ],
   "prices": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "services": [
       {
         "id": "netflix",
