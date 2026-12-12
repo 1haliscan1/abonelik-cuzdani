@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "sources": [
     {
       "program": "Bonus",
@@ -741,10 +741,30 @@
       "join": "Papara Card ile markanın kendi sitesinden öde",
       "url": "https://www.papara.com/en/cashback/ai-cashback",
       "detailChecked": true
+    },
+    {
+      "id": "enpara-ogrenci-2612",
+      "program": "Enpara",
+      "bank": "Enpara.com",
+      "title": "Spotify veya YouTube Premium Öğrenci üyelik ücretiniz + 500 TL",
+      "cat": "Eğlence",
+      "keywords": [
+        "spotify",
+        "youtube",
+        "öğrenci"
+      ],
+      "reward": "Aylık öğrenci paketi ücreti + 500 TL'ye kadar iade",
+      "cap": 5500,
+      "start": "2026-02-01",
+      "end": "2026-12-31",
+      "audience": "2003 ve sonrası doğumlu, Enpara'da öğrenci olarak kayıtlı müşteriler; o ay en az 7.500 TL harcama",
+      "join": "Katılım adımı yok; öğrenci üyeliğini Enpara kartı veya Encard ile öde (operatör faturası, iTunes ve Google Play hariç)",
+      "url": "https://www.enpara.com/kampanyalar/ogrenci-kampanyasi",
+      "detailChecked": true
     }
   ],
   "prices": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-12",
     "services": [
       {
         "id": "netflix",
