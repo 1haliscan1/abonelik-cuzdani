@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "sources": [
     {
       "program": "Bonus",
@@ -29,7 +29,7 @@
       "program": "Paraf",
       "bank": "Halkbank",
       "url": "https://www.paraf.com.tr/tr/kampanyalar.html",
-      "status": "ilgili kampanya yok"
+      "status": "sayfa okunamadı"
     },
     {
       "program": "Bankkart",
@@ -657,7 +657,7 @@
       ],
       "reward": "1.000 TL MaxiPuan",
       "cap": 1000,
-      "end": "2027-06-01",
+      "end": "2027-05-31",
       "audience": "Maximum kart sahipleri",
       "join": "Detaylar kampanya sayfasında",
       "url": "https://www.maximum.com.tr/kampanyalar",
@@ -764,7 +764,7 @@
     }
   ],
   "prices": {
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "services": [
       {
         "id": "netflix",
