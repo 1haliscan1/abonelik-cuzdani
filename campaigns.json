@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "sources": [
     {
       "program": "Bonus",
@@ -657,7 +657,7 @@
       ],
       "reward": "1.000 TL MaxiPuan",
       "cap": 1000,
-      "end": "2027-05-31",
+      "end": "2026-12-31",
       "audience": "Maximum kart sahipleri",
       "join": "Detaylar kampanya sayfasında",
       "url": "https://www.maximum.com.tr/kampanyalar",
@@ -761,10 +761,29 @@
       "join": "Katılım adımı yok; öğrenci üyeliğini Enpara kartı veya Encard ile öde (operatör faturası, iTunes ve Google Play hariç)",
       "url": "https://www.enpara.com/kampanyalar/ogrenci-kampanyasi",
       "detailChecked": true
+    },
+    {
+      "id": "akbank-fasya-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "Fasya abonelik paketlerinde %30 indirim",
+      "cat": "Diğer",
+      "keywords": [
+        "fasya",
+        "fitness",
+        "spor"
+      ],
+      "reward": "%30 indirim (kişiye özel kodla)",
+      "cap": null,
+      "end": "2026-12-31",
+      "audience": "Akbank'ın seçtiği müşteriler; aktif Fasya aboneliği olmayanlar",
+      "join": "Akbank Mobil'den kodu al, fasya.app/partner/akbank ödeme sayfasında gir",
+      "url": "https://www.akbank.com/kampanyalar/fasyaappkampanya",
+      "detailChecked": false
     }
   ],
   "prices": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-15",
     "services": [
       {
         "id": "netflix",
