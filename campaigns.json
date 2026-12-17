@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "sources": [
     {
       "program": "Bonus",
@@ -35,7 +35,7 @@
       "program": "Bankkart",
       "bank": "Ziraat Bankası",
       "url": "https://www.bankkart.com.tr/kampanyalar",
-      "status": "ok"
+      "status": "sayfa okunamadı"
     },
     {
       "program": "Enpara",
@@ -783,7 +783,7 @@
     }
   ],
   "prices": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "services": [
       {
         "id": "netflix",
