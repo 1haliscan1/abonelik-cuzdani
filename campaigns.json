@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "sources": [
     {
       "program": "Bonus",
@@ -122,24 +122,6 @@
       "join": "Çocuğu Ailem alanına ekle, 24 saat sonra promosyon kodu alanına TIYATRO1 yaz",
       "url": "https://www.bonus.com.tr/kampanyalar/bonus-theatre-clix-kampanyasi",
       "detailChecked": true
-    },
-    {
-      "id": "maximum-esim",
-      "program": "Maximum",
-      "bank": "İş Bankası",
-      "title": "EsimBooking.com eSIM roaming data paketlerinde Maximiles ile %40 indirim",
-      "cat": "Diğer",
-      "keywords": [
-        "esim",
-        "roaming"
-      ],
-      "reward": "Maximiles ile ödemede %40 indirim",
-      "cap": null,
-      "end": "2027-01-01",
-      "audience": "Maximiles kart sahipleri",
-      "join": "Detaylar kampanya sayfasında",
-      "url": "https://www.maximum.com.tr/kampanyalar",
-      "detailChecked": false
     },
     {
       "id": "enpara-dijital-2026",
@@ -783,7 +765,7 @@
     }
   ],
   "prices": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "services": [
       {
         "id": "netflix",
