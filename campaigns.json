@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "sources": [
     {
       "program": "Bonus",
@@ -765,7 +765,7 @@
     }
   ],
   "prices": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "services": [
       {
         "id": "netflix",
