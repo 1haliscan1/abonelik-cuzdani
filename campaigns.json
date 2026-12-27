@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "sources": [
     {
       "program": "Bonus",
@@ -762,10 +762,70 @@
       "join": "Akbank Mobil'den kodu al, fasya.app/partner/akbank ödeme sayfasında gir",
       "url": "https://www.akbank.com/kampanyalar/fasyaappkampanya",
       "detailChecked": false
+    },
+    {
+      "id": "akbank-youtube-altin-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "YouTube Premium ödemesine 120 TL chip-para",
+      "cat": "Eğlence",
+      "keywords": [
+        "youtube"
+      ],
+      "reward": "120 TL chip-para, müşteri başına bir kez",
+      "cap": 120,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "audience": "Mobilin Akbanklısı Altın seviye müşteriler",
+      "join": "Akbank Mobil > Kampanyalar'dan katıl, Akbank Kart, Axess, Wings veya Free ile 119,99 TL üzeri bir YouTube Premium ödemesi yap; chip-para 12 Ocak'ta yüklenir",
+      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-youtube-kampanyasi",
+      "detailChecked": true
+    },
+    {
+      "id": "akbank-tod-superlig-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "TOD 1 aylık Süper Lig paketi ücretsiz",
+      "cat": "Eğlence",
+      "keywords": [
+        "tod"
+      ],
+      "reward": "Ücretsiz TOD 1 aylık Süper Lig paketi üyeliği",
+      "cap": null,
+      "end": "2027-01-03",
+      "audience": "Mobilin Akbanklısı Altın seviye müşteriler",
+      "join": "Akbank Mobil'den kupon kodunu al, todtv.com.tr'de kullan",
+      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-tod-1-aylik-super-lig-paketi",
+      "detailChecked": true
+    },
+    {
+      "id": "akbank-1e1-dijital-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "Dijital platform üyeliklerine %25 indirim (1e1 Bankacılık)",
+      "cat": "Eğlence",
+      "keywords": [
+        "hbo max",
+        "netflix",
+        "gain",
+        "youtube",
+        "mubi",
+        "disney+",
+        "exxen",
+        "digiturk",
+        "spotify"
+      ],
+      "reward": "%25 indirim, ayda en fazla 100 TL",
+      "cap": 100,
+      "end": "2026-12-31",
+      "audience": "Davet edilen 1e1 Bankacılık müşterileri",
+      "join": "Akbank Mobil > Kampanyalar > 1e1 Ayrıcalıklar Dünyası > Programa Katıl",
+      "url": "https://www.akbank.com/1e1-bankacilik/ayricaliklar-dunyasi/dijital-platform-ayricaligi",
+      "detailChecked": true
     }
   ],
   "prices": {
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "services": [
       {
         "id": "netflix",
