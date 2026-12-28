@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "sources": [
     {
       "program": "Bonus",
@@ -292,24 +292,6 @@
       "audience": "18–26 yaş, Üniversiteli Akbanklı programındaki öğrenciler (Axess, Wings, Axess Öğrenci, Akbank kart)",
       "join": "Akbank Mobil > Kampanyalar'dan Üniversiteli Akbanklı'ya katıl; App Store ve çip para ödemeleri sayılmaz",
       "url": "https://www.akbank.com/kampanyalar/dijital-platform-kampanyasi",
-      "detailChecked": true
-    },
-    {
-      "id": "on-tod-2026",
-      "program": "ON",
-      "bank": "ON Dijital Bankacılık",
-      "title": "TOD 12 aylık Süper Lig paketinde %15 indirim",
-      "cat": "Eğlence",
-      "keywords": [
-        "tod"
-      ],
-      "reward": "12 aylık Süper Lig Paketi 4 Ekran'da %15 indirim, kişi başı bir kez",
-      "cap": null,
-      "start": "2026-08-19",
-      "end": "2026-12-31",
-      "audience": "ON Dijital müşterileri (Digitürk uydu üyeleri hariç)",
-      "join": "ON Dijital uygulaması > Avantajlar Dünyası'ndan kodu al, epintower.com'da ya da ödeme ekranında kullan",
-      "url": "https://on.com.tr/kampanyalar/tod-tv-kampanyasi",
       "detailChecked": true
     },
     {
@@ -822,10 +804,62 @@
       "join": "Akbank Mobil > Kampanyalar > 1e1 Ayrıcalıklar Dünyası > Programa Katıl",
       "url": "https://www.akbank.com/1e1-bankacilik/ayricaliklar-dunyasi/dijital-platform-ayricaligi",
       "detailChecked": true
+    },
+    {
+      "id": "akbank-tod-haftalik-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "TOD Haftalık Taraftar Paketi ücretsiz",
+      "cat": "Eğlence",
+      "keywords": [
+        "tod"
+      ],
+      "reward": "Ücretsiz TOD Haftalık Taraftar Paketi (web ve mobil)",
+      "cap": null,
+      "end": "2027-01-03",
+      "audience": "Mobilin Akbanklısı Gümüş seviye müşteriler",
+      "join": "Akbank Mobil'den kodu al, todtv.com.tr/kupon-kodu adresinde kullan; kod sayısı sınırlı",
+      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-tod-haftalik-taraftar-paketi",
+      "detailChecked": true
+    },
+    {
+      "id": "akbank-tod-eglence-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "TOD 1 aylık Eğlence Paketi ücretsiz",
+      "cat": "Eğlence",
+      "keywords": [
+        "tod"
+      ],
+      "reward": "1 ay boyunca Eğlence Paketi içeriklerini izleme hakkı",
+      "cap": null,
+      "end": "2027-01-03",
+      "audience": "Mobilin Akbanklısı Bronz seviye müşteriler",
+      "join": "Akbank Mobil'den kodu al, todtv.com.tr/kupon-kodu adresinde kullan; kod sayısı sınırlı",
+      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-tod-1-aylik-eglence-paketi",
+      "detailChecked": true
+    },
+    {
+      "id": "akbank-pocket-esim-altin-2612",
+      "program": "Axess",
+      "bank": "Akbank",
+      "title": "Pocket eSIM paketlerinde %35 indirim (Altın seviye)",
+      "cat": "Diğer",
+      "keywords": [
+        "pocket esim",
+        "esim"
+      ],
+      "reward": "%35 indirim",
+      "cap": null,
+      "end": "2026-12-31",
+      "audience": "Mobilin Akbanklısı Altın seviye müşteriler",
+      "join": "Akbank Mobil'den kodu al, Pocket eSIM uygulamasında kullan",
+      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-pocket-esim-kampanyasi",
+      "detailChecked": true
     }
   ],
   "prices": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-28",
     "services": [
       {
         "id": "netflix",
