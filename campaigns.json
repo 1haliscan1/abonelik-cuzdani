@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "sources": [
     {
       "program": "Bonus",
@@ -609,25 +609,6 @@
       "detailChecked": false
     },
     {
-      "id": "maximum-macfit-2612",
-      "program": "Maximum",
-      "bank": "İş Bankası",
-      "title": "MACFit'te 1.000 TL MaxiPuan",
-      "cat": "Diğer",
-      "keywords": [
-        "macfit",
-        "spor salonu",
-        "gym"
-      ],
-      "reward": "1.000 TL MaxiPuan",
-      "cap": 1000,
-      "end": "2026-12-31",
-      "audience": "Maximum kart sahipleri",
-      "join": "Detaylar kampanya sayfasında",
-      "url": "https://www.maximum.com.tr/kampanyalar",
-      "detailChecked": false
-    },
-    {
       "id": "maximum-esim-roaming-2612",
       "program": "Maximum",
       "bank": "İş Bankası",
@@ -859,7 +840,7 @@
     }
   ],
   "prices": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "services": [
       {
         "id": "netflix",
@@ -977,17 +958,21 @@
           "hbo",
           "blutv"
         ],
-        "url": "https://www.karekod.org/blog/dijital-platform-uyelik-ucretleri/",
+        "url": "https://www.sozcu.com.tr/aboneligi-olanlar-dikkat-8-ocak-tan-sonraki-faturaya-yansiyacak-p393969",
         "plans": [
           {
             "name": "Standart",
-            "price": 229.9
+            "price": 259.9,
+            "prev": 229.9
           },
           {
             "name": "Özel",
-            "price": 299.9
+            "price": 349.9,
+            "prev": 299.9
           }
-        ]
+        ],
+        "changed": "2026-12-27",
+        "note": "Aralık 2026 zammı: Standart 8 Aralık'tan itibaren; Özel planda mevcut üyelere 8 Ocak 2027 ya da sonraki ilk ödeme gününden itibaren."
       },
       {
         "id": "prime",
@@ -996,17 +981,20 @@
           "amazon",
           "prime"
         ],
-        "url": "https://www.karekod.org/blog/dijital-platform-uyelik-ucretleri/",
+        "url": "https://www.sozcu.com.tr/aboneligi-olanlar-dikkat-8-ocak-tan-sonraki-faturaya-yansiyacak-p393969",
         "plans": [
           {
             "name": "Prime",
-            "price": 69.9
+            "price": 99.9,
+            "prev": 69.9
           },
           {
             "name": "Prime + reklamsız",
             "price": 129.8
           }
-        ]
+        ],
+        "changed": "2026-12-27",
+        "note": "Aralık 2026 zammı: yeni üyelere 8 Aralık'tan, mevcut üyelere 8 Ocak 2027 sonrası ilk ödeme döneminden itibaren."
       },
       {
         "id": "exxen",
