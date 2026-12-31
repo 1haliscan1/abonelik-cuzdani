@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "sources": [
     {
       "program": "Bonus",
@@ -134,10 +134,10 @@
         "spotify",
         "youtube"
       ],
-      "reward": "Harcamanın %50'si, ayda en fazla 150 TL (toplam 900 TL)",
+      "reward": "Harcamanın %50'si, ayda en fazla 150 TL (toplam 1.800 TL)",
       "cap": 150,
       "start": "2026-02-01",
-      "end": "2026-12-31",
+      "end": "2027-01-31",
       "audience": "Enpara kredi kartı sahipleri, ayın Enparalısı olanlar",
       "join": "Enpara kredi kartıyla öde ve ay sonuna kadar Ayın Enparalısı ol; iTunes, Google Play ve fatura ile ödeme sayılmaz",
       "url": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
@@ -185,10 +185,10 @@
         "chatgpt",
         "gemini"
       ],
-      "reward": "Harcamanın %50'si, ayda en fazla 250 TL (toplam 1.000 TL)",
+      "reward": "Harcamanın %50'si, ayda en fazla 250 TL",
       "cap": 250,
       "start": "2026-02-01",
-      "end": "2026-12-31",
+      "end": "2027-01-31",
       "audience": "Enpara kredi kartı veya Encard sahipleri, ayın Enparalısı olanlar",
       "join": "Enpara kredi kartı/Encard ile öde ve ay sonuna kadar Ayın Enparalısı ol; App Store ve Google Play ödemeleri de sayılır",
       "url": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
@@ -209,10 +209,10 @@
         "game pass",
         "microsoft store"
       ],
-      "reward": "Ayın ilk 750 TL ve üzeri tek harcamasına 150 TL (toplam 750 TL)",
+      "reward": "Ayın ilk 750 TL ve üzeri tek harcamasına 150 TL (toplam 1.800 TL)",
       "cap": 150,
       "start": "2026-02-01",
-      "end": "2026-12-31",
+      "end": "2027-01-31",
       "audience": "Enpara kredi kartı sahipleri, ayın Enparalısı olanlar",
       "join": "Enpara kredi kartıyla öde ve ay sonuna kadar Ayın Enparalısı ol",
       "url": "https://www.enpara.com/kampanyalar/oyun-kampanyasi",
@@ -840,7 +840,7 @@
     }
   ],
   "prices": {
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "services": [
       {
         "id": "netflix",
