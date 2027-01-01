@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "sources": [
     {
       "program": "Bonus",
@@ -78,9 +78,9 @@
       "keywords": [
         "s sport"
       ],
-      "reward": "Yıllık üyelikte 800 TL indirim",
-      "cap": 800,
-      "end": "2027-01-01",
+      "reward": "S Sport Plus yıllık üyelik 2.999 TL yerine 1.999 TL (1.000 TL indirim)",
+      "cap": 1000,
+      "end": "2027-02-28",
       "audience": "Maximum kart sahipleri",
       "join": "Detaylar kampanya sayfasında",
       "url": "https://www.maximum.com.tr/kampanyalar",
@@ -105,25 +105,6 @@
       "detailChecked": false
     },
     {
-      "id": "bonus-theatre-clix",
-      "program": "Bonus",
-      "bank": "Garanti BBVA",
-      "title": "Theatre Clix'te 1 aylık abonelik hediye",
-      "cat": "Eğlence",
-      "keywords": [
-        "theatre clix",
-        "tiyatro"
-      ],
-      "reward": "1 aylık abonelik ücreti karta iade",
-      "cap": null,
-      "start": "2026-08-26",
-      "end": "2026-12-31",
-      "audience": "18 yaş altı çocuğunu Garanti BBVA Mobil'de ilk kez Ailem alanına ekleyenler",
-      "join": "Çocuğu Ailem alanına ekle, 24 saat sonra promosyon kodu alanına TIYATRO1 yaz",
-      "url": "https://www.bonus.com.tr/kampanyalar/bonus-theatre-clix-kampanyasi",
-      "detailChecked": true
-    },
-    {
       "id": "enpara-dijital-2026",
       "program": "Enpara",
       "bank": "Enpara.com",
@@ -141,38 +122,6 @@
       "audience": "Enpara kredi kartı sahipleri, ayın Enparalısı olanlar",
       "join": "Enpara kredi kartıyla öde ve ay sonuna kadar Ayın Enparalısı ol; iTunes, Google Play ve fatura ile ödeme sayılmaz",
       "url": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
-      "detailChecked": true
-    },
-    {
-      "id": "on-dijital-2026",
-      "program": "ON",
-      "bank": "ON Dijital Bankacılık",
-      "title": "Dijital üyeliklerde %50 iade",
-      "cat": "Eğlence",
-      "keywords": [
-        "netflix",
-        "spotify",
-        "youtube",
-        "amazon",
-        "prime",
-        "hbo",
-        "exxen",
-        "gain",
-        "disney",
-        "tv+",
-        "tv plus",
-        "s sport",
-        "tod",
-        "tabii",
-        "mubi"
-      ],
-      "reward": "Ödemenin %50'si, ayda en fazla 250 TL (toplam 2.000 TL)",
-      "cap": 250,
-      "start": "2026-02-03",
-      "end": "2026-12-31",
-      "audience": "ON Dijital müşterileri (banka veya kredi kartı)",
-      "join": "ON kartıyla doğrudan platformun sitesinden/uygulamasından öde; aracı firmalar sayılmaz",
-      "url": "https://on.com.tr/dijital-uyeliklerde-50-iade-onda",
       "detailChecked": true
     },
     {
@@ -219,32 +168,6 @@
       "detailChecked": true
     },
     {
-      "id": "on-fatura-hesap-2026",
-      "program": "ON",
-      "bank": "ON Dijital Bankacılık",
-      "title": "Otomatik fatura talimatına %50 iade",
-      "cat": "Diğer",
-      "keywords": [
-        "fatura",
-        "turkcell",
-        "vodafone",
-        "türk telekom",
-        "superonline",
-        "internet",
-        "elektrik",
-        "doğalgaz",
-        "su faturası"
-      ],
-      "reward": "Faturanın %50'si, fatura başına 100 TL, ayda en fazla 300 TL",
-      "cap": 300,
-      "start": "2026-01-22",
-      "end": "2026-12-31",
-      "audience": "ON Dijital'in belirlediği müşteriler (ON vadesiz hesaptan ödeme)",
-      "join": "ON Dijital'den \"Hemen Katıl\", sonra yeni fatura talimatı ver",
-      "url": "https://on.com.tr/kampanyalar/otomatik-fatura-talimati-kampanyasi",
-      "detailChecked": true
-    },
-    {
       "id": "on-fatura-kart-2026",
       "program": "ON",
       "bank": "ON Dijital Bankacılık",
@@ -264,54 +187,10 @@
       "reward": "İlk 3 faturanın %50'si, fatura başına 50 TL, ayda en fazla 150 TL",
       "cap": 150,
       "start": "2026-07-01",
-      "end": "2026-12-31",
+      "end": "2027-01-31",
       "audience": "ON Kredi Kartı sahipleri (Turknet ve Millenicom hariç)",
       "join": "Fatura talimatını ON Kredi Kartı'na tanımla",
       "url": "https://on.com.tr/on-kredi-karti-otomatik-fatura-odeme-kampanyasi-2921",
-      "detailChecked": true
-    },
-    {
-      "id": "axess-genc-dijital-2026",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "Netflix, Spotify, YouTube Premium, Disney+, BluTV, Gain ve tabii'ye %50 iade",
-      "cat": "Eğlence",
-      "keywords": [
-        "netflix",
-        "spotify",
-        "youtube",
-        "disney",
-        "blutv",
-        "hbo",
-        "gain",
-        "tabii"
-      ],
-      "reward": "Üyelik ücretinin %50'si, ayda en fazla 100 TL",
-      "cap": 100,
-      "end": "2026-12-31",
-      "audience": "18–26 yaş, Üniversiteli Akbanklı programındaki öğrenciler (Axess, Wings, Axess Öğrenci, Akbank kart)",
-      "join": "Akbank Mobil > Kampanyalar'dan Üniversiteli Akbanklı'ya katıl; App Store ve çip para ödemeleri sayılmaz",
-      "url": "https://www.akbank.com/kampanyalar/dijital-platform-kampanyasi",
-      "detailChecked": true
-    },
-    {
-      "id": "bankkart-google-play-2610",
-      "program": "Bankkart",
-      "bank": "Ziraat Bankası",
-      "title": "Mastercard logolu Bankkart ile Google Play'de %50 iade",
-      "cat": "Diğer",
-      "keywords": [
-        "google play",
-        "google one",
-        "play pass"
-      ],
-      "reward": "Tek seferde 5$ ve üzeri harcamaya %50 iade, ayda en fazla 5$",
-      "cap": null,
-      "start": "2026-10-13",
-      "end": "2026-12-31",
-      "audience": "Mastercard logolu bireysel Bankkart kredi ve banka kartı sahipleri",
-      "join": "Detaylar kampanya sayfasında",
-      "url": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/mastercard-logolu-bankkartinizla-google-playde-50-indirim",
       "detailChecked": true
     },
     {
@@ -326,34 +205,11 @@
       "reward": "Enpara Kredi Kartı ile ödenen Trendyol Plus üyelik ücreti iade, ertesi ayın 7'sinde vadesiz TL hesaba",
       "cap": null,
       "start": "2026-10-01",
-      "end": "2026-12-31",
+      "end": "2027-01-31",
       "audience": "Ayın Enparalıları",
       "join": "Ödeme yapılan ayın son gününe kadar Ayın Enparalısı olmak; sepette alınan üyelik ve 1 TL ilk çekim hariç",
       "url": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
       "detailChecked": true
-    },
-    {
-      "id": "papara-steam",
-      "program": "Papara",
-      "bank": "Papara",
-      "title": "Oyun platformlarına %20 anında cashback",
-      "cat": "Oyun",
-      "keywords": [
-        "steam",
-        "epic games",
-        "riot games",
-        "xbox",
-        "pubg",
-        "playstation"
-      ],
-      "reward": "%20 cashback, ayda en fazla 250 TL",
-      "cap": 250,
-      "audience": "Doğrulanmış Papara hesabı ve Papara Card sahipleri (bu ay ve geçen ay toplam en az 750 TL harcama)",
-      "join": "Papara Card ile platformun kendi sitesinden öde",
-      "url": "https://www.papara.com/en/cashback/gaming-cashback",
-      "detailChecked": true,
-      "start": "2026-12-01",
-      "end": "2026-12-31"
     },
     {
       "id": "papara-youtube",
@@ -378,8 +234,7 @@
       "join": "Papara Card ile platformun kendi sitesinden öde",
       "url": "https://www.papara.com/en/cashback/platform-cashback",
       "detailChecked": true,
-      "start": "2026-12-01",
-      "end": "2026-12-31"
+      "end": null
     },
     {
       "id": "papara-app-store",
@@ -436,177 +291,13 @@
         "tivibu",
         "fatura"
       ],
-      "reward": "%50 cashback, en fazla 50 TL",
+      "reward": "Fatura ödemesine cashback, en fazla 50 TL",
       "cap": 50,
       "audience": "Doğrulanmış Papara hesabı sahipleri",
       "join": "Faturayı Papara ile öde",
       "url": "https://www.papara.com/en/cashback/internet-tv-faturasi",
       "detailChecked": true,
-      "start": "2026-12-01",
-      "end": "2026-12-31"
-    },
-    {
-      "id": "axess-genc-oyun-2026",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "Steam ve Epic Games harcamalarına %50 iade",
-      "cat": "Oyun",
-      "keywords": [
-        "steam",
-        "epic"
-      ],
-      "reward": "Harcamanın %50'si, ayda en fazla 100 TL",
-      "cap": 100,
-      "end": "2026-12-31",
-      "audience": "18–26 yaş, Üniversiteli Akbanklı programındaki öğrenciler (Axess, Wings, Axess Öğrenci, Akbank kart)",
-      "join": "Akbank Mobil > Kampanyalar'dan Üniversiteli Akbanklı'ya katıl; ayda bir kez yararlanılır, uygulama mağazası ve chip-para ödemeleri sayılmaz",
-      "url": "https://www.akbank.com/kampanyalar/oyun-platformlari-kampanyasi",
-      "detailChecked": true
-    },
-    {
-      "id": "bonus-fatura-2612",
-      "program": "Bonus",
-      "bank": "Garanti BBVA",
-      "title": "Otomatik fatura talimatına 800 TL'ye varan bonus",
-      "cat": "Diğer",
-      "keywords": [
-        "fatura",
-        "turkcell",
-        "vodafone",
-        "türk telekom",
-        "superonline",
-        "internet",
-        "elektrik",
-        "doğalgaz"
-      ],
-      "reward": "2 yeni talimata 200, 4 talimata 400, 6 talimata 800 TL bonus",
-      "cap": 800,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "audience": "Bonus, Bonus American Express, Money Bonus, Bonus Genç ve Bonus Troy bireysel kartlar (Altın Bonus, Bonus Flexi ve Flexi Troy hariç)",
-      "join": "31 Aralık'a kadar 3340'a FATURA yaz (ya da BonusFlaş, şube, 444 0 333), sonra karttan yeni otomatik talimat ver; faturalar en az 3 kez karttan tahsil edilmeli",
-      "url": "https://www.bonus.com.tr/kampanyalar/ofo-1226",
-      "detailChecked": true
-    },
-    {
-      "id": "bonus-genc-steam-2612",
-      "program": "Bonus",
-      "bank": "Garanti BBVA",
-      "title": "Bonus Genç'le oyun harcamalarına toplam 500 TL bonus",
-      "cat": "Oyun",
-      "keywords": [
-        "steam",
-        "itunes",
-        "geforce now",
-        "apple"
-      ],
-      "reward": "Steam, iTunes veya GeForce NOW'da her 300 TL ve üzeri harcamaya 100 TL bonus",
-      "cap": 500,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "audience": "Bonus Genç kart ve Bonus Genç Paracard sahipleri",
-      "join": "BonusFlaş'tan bir kez \"Hemen Katıl\"; taksitli harcama ve cüzdan yüklemeleri sayılmaz",
-      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari",
-      "detailChecked": true
-    },
-    {
-      "id": "bonus-cep-fatura-2612",
-      "program": "Bonus",
-      "bank": "Garanti BBVA",
-      "title": "Otomatik cep telefonu fatura talimatına 1.250 TL bonus",
-      "cat": "Diğer",
-      "keywords": [
-        "fatura",
-        "turkcell",
-        "vodafone",
-        "türk telekom",
-        "cep telefonu",
-        "gsm"
-      ],
-      "reward": "Yeni ilk otomatik cep telefonu fatura talimatına 1.250 TL bonus, Aralık'ta bir kez",
-      "cap": 1250,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "audience": "18–26 yaş, Garanti BBVA Genç müşterileri (maaş müşterileri hariç)",
-      "join": "Talimattan önce Garanti BBVA Mobil > Genç alanında \"Hemen Katıl\", sonra yeni cep telefonu fatura talimatı ver",
-      "url": "https://www.bonus.com.tr/kampanyalar/bonus-fatura-talimati-kampanyasi",
-      "detailChecked": true
-    },
-    {
-      "id": "on-chatgpt-2612",
-      "title": "ON Kredi Kartı ile ChatGPT'ye %50 iade",
-      "cat": "Verimlilik",
-      "keywords": [
-        "chatgpt",
-        "openai"
-      ],
-      "reward": "ChatGPT harcamasının %50'si, en fazla 250 TL",
-      "cap": 250,
-      "url": "https://on.com.tr/kampanyalar/on-kredi-karti-chatgpt-kampanyasi",
-      "program": "ON",
-      "bank": "ON Dijital Bankacılık",
-      "audience": "ON Kredi Kartı (fiziki veya sanal) sahibi ON Dijital müşterileri",
-      "join": "İlk harcamadan önce ON Dijital'de \"Hemen Katıl\"; yalnızca ChatGPT'nin kendi sitesinden yapılan ödemeler sayılır, Google Play ve App Store hariç",
-      "detailChecked": true,
-      "start": "2026-12-01",
-      "end": "2026-12-31"
-    },
-    {
-      "id": "akbank-pocket-esim-2612",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "Pocket eSIM'de %30 indirim",
-      "cat": "Diğer",
-      "keywords": [
-        "esim",
-        "pocket esim",
-        "roaming"
-      ],
-      "reward": "Pocket eSIM paketlerinde %30 indirim (kişiye özel kodla)",
-      "cap": null,
-      "end": "2026-12-31",
-      "audience": "Akbank Mobil kullanıcıları",
-      "join": "Akbank Mobil'den kişiye özel kodu al; koşulları kampanya sayfasından teyit edin",
-      "url": "https://www.akbank.com/kampanyalar/pocket-esim-kampanyasi",
-      "detailChecked": false
-    },
-    {
-      "id": "akbank-meditopia-2612",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "Meditopia Premium 1 ay ücretsiz",
-      "cat": "Verimlilik",
-      "keywords": [
-        "meditopia"
-      ],
-      "reward": "1 aylık Meditopia Premium üyelik (kod sayısı sınırlı, kişi başı bir kez)",
-      "cap": null,
-      "end": "2026-12-31",
-      "audience": "Mobilin Akbanklısı müşterileri",
-      "join": "Akbank Mobil > Kampanyalar'dan kodu al, Meditopia uygulamasında Profil > Ayarlar > Kod kullan",
-      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-meditopia-kampanyasi",
-      "detailChecked": true
-    },
-    {
-      "id": "maximum-yapay-zeka-2612",
-      "program": "Maximum",
-      "bank": "İş Bankası",
-      "title": "2026'daki ilk yapay zekâ ödemenize 250 TL'ye varan MaxiPuan",
-      "cat": "Verimlilik",
-      "keywords": [
-        "chatgpt",
-        "openai",
-        "claude",
-        "gemini",
-        "midjourney"
-      ],
-      "reward": "250 TL'ye varan MaxiPuan",
-      "cap": 250,
-      "end": "2026-12-31",
-      "audience": "Maximum kart sahipleri",
-      "join": "Detaylar kampanya sayfasında",
-      "url": "https://www.maximum.com.tr/kampanyalar",
-      "detailChecked": false
+      "end": null
     },
     {
       "id": "maximum-esim-roaming-2612",
@@ -620,50 +311,11 @@
       ],
       "reward": "%40 indirim",
       "cap": null,
-      "end": "2027-01-01",
+      "end": "2027-12-31",
       "audience": "Maximiles kart sahipleri",
       "join": "Detaylar kampanya sayfasında",
       "url": "https://www.maximum.com.tr/kampanyalar",
       "detailChecked": false
-    },
-    {
-      "id": "akbank-fatura-davet-2612",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "Yakınlarını otomatik fatura talimatına davet et, chip-para kazan",
-      "cat": "Diğer",
-      "keywords": [
-        "fatura",
-        "otomatik fatura",
-        "talimat"
-      ],
-      "reward": "Davet edilen kişi başına seviyeye göre 300, 600 veya 900 TL chip-para",
-      "cap": 5400,
-      "end": "2026-12-31",
-      "audience": "Bireysel Akbank müşterileri (davet edilenin son 90 günde Akbank fatura talimatı olmamalı)",
-      "join": "Akbank Mobil'de Davet Et Kazan'dan kodu al; davet edilen kodu girip fatura talimatı verir",
-      "url": "https://www.akbank.com/kampanyalar/akbankli-yakinlarini-otomatik-fatura-talimatina-davet-et",
-      "detailChecked": false
-    },
-    {
-      "id": "on-wise-rise-2612",
-      "program": "ON",
-      "bank": "ON Dijital Bankacılık",
-      "title": "Wise&Rise üyeliklerinde %60 indirim",
-      "cat": "Verimlilik",
-      "keywords": [
-        "wise&rise",
-        "wisenrise",
-        "wise rise"
-      ],
-      "reward": "%60 indirim",
-      "cap": null,
-      "start": "2025-06-03",
-      "end": "2026-12-31",
-      "audience": "Tüm ON Dijital müşterileri, kişi başı bir kez",
-      "join": "ON Dijital uygulamasında Avantajlar Dünyası'ndan tek kullanımlık kodu al, wisenrise.com ödemesinde gir",
-      "url": "https://on.com.tr/wise-rise-kampanyasi",
-      "detailChecked": true
     },
     {
       "id": "papara-ai-2612",
@@ -678,10 +330,9 @@
         "google one",
         "gemini"
       ],
-      "reward": "%25 cashback, ayda en fazla 250 TL",
-      "cap": 250,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
+      "reward": "%20 cashback, ayda en fazla 300 TL",
+      "cap": 300,
+      "end": null,
       "audience": "Doğrulanmış Papara hesabı ve Papara Card sahipleri (bu ay ve geçen ay toplam en az 750 TL harcama)",
       "join": "Papara Card ile markanın kendi sitesinden öde",
       "url": "https://www.papara.com/en/cashback/ai-cashback",
@@ -701,47 +352,10 @@
       "reward": "Aylık öğrenci paketi ücreti + 500 TL'ye kadar iade",
       "cap": 5500,
       "start": "2026-02-01",
-      "end": "2026-12-31",
+      "end": "2027-01-31",
       "audience": "2003 ve sonrası doğumlu, Enpara'da öğrenci olarak kayıtlı müşteriler; o ay en az 7.500 TL harcama",
       "join": "Katılım adımı yok; öğrenci üyeliğini Enpara kartı veya Encard ile öde (operatör faturası, iTunes ve Google Play hariç)",
       "url": "https://www.enpara.com/kampanyalar/ogrenci-kampanyasi",
-      "detailChecked": true
-    },
-    {
-      "id": "akbank-fasya-2612",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "Fasya abonelik paketlerinde %30 indirim",
-      "cat": "Diğer",
-      "keywords": [
-        "fasya",
-        "fitness",
-        "spor"
-      ],
-      "reward": "%30 indirim (kişiye özel kodla)",
-      "cap": null,
-      "end": "2026-12-31",
-      "audience": "Akbank'ın seçtiği müşteriler; aktif Fasya aboneliği olmayanlar",
-      "join": "Akbank Mobil'den kodu al, fasya.app/partner/akbank ödeme sayfasında gir",
-      "url": "https://www.akbank.com/kampanyalar/fasyaappkampanya",
-      "detailChecked": false
-    },
-    {
-      "id": "akbank-youtube-altin-2612",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "YouTube Premium ödemesine 120 TL chip-para",
-      "cat": "Eğlence",
-      "keywords": [
-        "youtube"
-      ],
-      "reward": "120 TL chip-para, müşteri başına bir kez",
-      "cap": 120,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "audience": "Mobilin Akbanklısı Altın seviye müşteriler",
-      "join": "Akbank Mobil > Kampanyalar'dan katıl, Akbank Kart, Axess, Wings veya Free ile 119,99 TL üzeri bir YouTube Premium ödemesi yap; chip-para 12 Ocak'ta yüklenir",
-      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-youtube-kampanyasi",
       "detailChecked": true
     },
     {
@@ -759,31 +373,6 @@
       "audience": "Mobilin Akbanklısı Altın seviye müşteriler",
       "join": "Akbank Mobil'den kupon kodunu al, todtv.com.tr'de kullan",
       "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-tod-1-aylik-super-lig-paketi",
-      "detailChecked": true
-    },
-    {
-      "id": "akbank-1e1-dijital-2612",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "Dijital platform üyeliklerine %25 indirim (1e1 Bankacılık)",
-      "cat": "Eğlence",
-      "keywords": [
-        "hbo max",
-        "netflix",
-        "gain",
-        "youtube",
-        "mubi",
-        "disney+",
-        "exxen",
-        "digiturk",
-        "spotify"
-      ],
-      "reward": "%25 indirim, ayda en fazla 100 TL",
-      "cap": 100,
-      "end": "2026-12-31",
-      "audience": "Davet edilen 1e1 Bankacılık müşterileri",
-      "join": "Akbank Mobil > Kampanyalar > 1e1 Ayrıcalıklar Dünyası > Programa Katıl",
-      "url": "https://www.akbank.com/1e1-bankacilik/ayricaliklar-dunyasi/dijital-platform-ayricaligi",
       "detailChecked": true
     },
     {
@@ -821,26 +410,27 @@
       "detailChecked": true
     },
     {
-      "id": "akbank-pocket-esim-altin-2612",
-      "program": "Axess",
-      "bank": "Akbank",
-      "title": "Pocket eSIM paketlerinde %35 indirim (Altın seviye)",
-      "cat": "Diğer",
+      "id": "on-chatgpt-2701",
+      "title": "ON Kredi Kartı ile ChatGPT harcamasına %50 iade",
+      "cat": "Verimlilik",
       "keywords": [
-        "pocket esim",
-        "esim"
+        "chatgpt",
+        "openai"
       ],
-      "reward": "%35 indirim",
-      "cap": null,
-      "end": "2026-12-31",
-      "audience": "Mobilin Akbanklısı Altın seviye müşteriler",
-      "join": "Akbank Mobil'den kodu al, Pocket eSIM uygulamasında kullan",
-      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-pocket-esim-kampanyasi",
-      "detailChecked": true
+      "reward": "ChatGPT harcamasının %50'si, en fazla 250 TL",
+      "cap": 250,
+      "url": "https://on.com.tr/kampanyalar/on-kredi-karti-chatgpt-kampanyasi",
+      "program": "ON",
+      "bank": "ON Dijital Bankacılık",
+      "audience": "ON Dijital müşterileri, ON Kredi Kartı (fiziki veya sanal)",
+      "join": "İlk harcamadan önce ON Dijital'de Hemen Katıl'a bas, ChatGPT sitesinden doğrudan öde; Play Store ve App Store ödemeleri sayılmaz",
+      "detailChecked": true,
+      "start": "2027-01-01",
+      "end": "2027-01-31"
     }
   ],
   "prices": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "services": [
       {
         "id": "netflix",
