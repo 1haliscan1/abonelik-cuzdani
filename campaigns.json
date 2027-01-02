@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "sources": [
     {
       "program": "Bonus",
@@ -427,10 +427,48 @@
       "detailChecked": true,
       "start": "2027-01-01",
       "end": "2027-01-31"
+    },
+    {
+      "id": "bonus-genc-steam-2701",
+      "program": "Bonus",
+      "bank": "Garanti BBVA",
+      "title": "Bonus Genç ile oyun harcamalarına toplam 500 TL bonus",
+      "cat": "Oyun",
+      "keywords": [
+        "steam",
+        "itunes",
+        "geforce now"
+      ],
+      "reward": "Steam, iTunes veya GeForce NOW Game+'ta her 300 TL ve üzeri harcamaya 100 TL bonus",
+      "cap": 500,
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "audience": "18–26, Bonus Genç ve Bonus Genç Paracard sahipleri",
+      "join": "BonusFlaş'tan HEMEN KATIL; taksitli, cüzdan ve yurt dışı harcamalar sayılmaz, bonus 3 Şubat–5 Mart 2027 arasında kullanılabilir",
+      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanya",
+      "detailChecked": true
+    },
+    {
+      "id": "bankkart-trendyol-plus-2701",
+      "program": "Bankkart",
+      "bank": "Ziraat Bankası",
+      "title": "2 aylık Trendyol Plus üyelik ücreti iade",
+      "cat": "Alışveriş",
+      "keywords": [
+        "trendyol"
+      ],
+      "reward": "Trendyol'da tek seferde 2.000 TL ve üzeri alışverişe 2 aylık Trendyol Plus üyelik ücreti iade",
+      "cap": 150,
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "audience": "Asıl Bankkart kredi kartı sahipleri (banka kartı ve Bankkart Ücretsiz hariç)",
+      "join": "Bankkart Mobil'den katıl; iade 2 Şubat–2 Nisan 2027 arasında alınan üyelik ücretlerine yapılır",
+      "url": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/trendyolda-2-aylik-trendyol-plus-uyelik-ucreti-bizden",
+      "detailChecked": true
     }
   ],
   "prices": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "services": [
       {
         "id": "netflix",
